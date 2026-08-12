@@ -1,5 +1,5 @@
 metadata:
-  last_updated: '2026-07-22'
+  last_updated: '2026-08-12'
 papers:
   hMhOf1QAAAAJ:-f6ydRqryjwC:
     citations: 53
@@ -22,11 +22,11 @@ papers:
     title: 'Analysis of spatial damage characteristics of rock under multiple high-voltage pulse discharges: I. Cross-section characteristics'
     year: '2023'
   hMhOf1QAAAAJ:4TOpqqG69KYC:
-    citations: 4
+    citations: 3
     title: "\u6C34\u95F4\u9699\u51FB\u7A7F\u653E\u7535\u6A21\u5F0F\u5BF9\u6FC0\u6CE2\u5F3A\u5EA6\u7684\u5F71\u54CD\u5206\u6790"
     year: '2017'
   hMhOf1QAAAAJ:5nxA0vEk-isC:
-    citations: 67
+    citations: 69
     title: Influence of deposited energy on shock wave induced by underwater pulsed current discharge
     year: '2016'
   hMhOf1QAAAAJ:7PzlFSSx8tAC:
@@ -34,7 +34,7 @@ papers:
     title: "Improved one-dimensional \u201Cpiston\u201D model of electrohydraulic shock wave based on discharge current interception"
     year: '2021'
   hMhOf1QAAAAJ:8k81kl-MbHgC:
-    citations: 66
+    citations: 67
     title: Intensity improvement of shock waves induced by liquid electrical discharges
     year: '2017'
   hMhOf1QAAAAJ:9ZlFYXVOiuMC:
@@ -50,7 +50,7 @@ papers:
     title: Energy-based numerical prediction of electrohydraulic shock wave via a two-stage algorithm
     year: '2026'
   hMhOf1QAAAAJ:HDshCWvjkbEC:
-    citations: 12
+    citations: 13
     title: Plasma-based identification of gases in a laser-induced cavitation bubble
     year: '2023'
   hMhOf1QAAAAJ:IWHjjKOFINEC:
@@ -63,10 +63,10 @@ papers:
     year: '2023'
   hMhOf1QAAAAJ:J_g5lzvAfSwC:
     citations: 2
-    title: 'FROM CLASSICAL MODELS TO NEURAL OPERATORS: A STUDY ON MOORING TENSION PREDICTION FOR FLOATING OFFSHORE WIND TURBINE'
+    title: 'From classical models to neural operators: a study on mooring tension prediction for floating offshore wind turbine'
     year: '2025'
   hMhOf1QAAAAJ:KlAtU1dfN6UC:
-    citations: 11
+    citations: 10
     title: Morphology and development of underwater subsonic streamer under needle to plane electrodes
     year: '2018'
   hMhOf1QAAAAJ:L8Ckcad2t8MC:
@@ -150,12 +150,12 @@ papers:
     title: 'Subsonic streamers in water: Initiation, propagation and morphology'
     year: '2017'
   hMhOf1QAAAAJ:WF5omc3nYNoC:
-    citations: 48
+    citations: 47
     title: Diagnosis of transformer winding faults based on FEM simulation and on-site experiments
     year: '2016'
   hMhOf1QAAAAJ:Wp0gIr-vW9MC:
     citations: 3
-    title: Winding Fault Diagnosis of Power Transformer Based on Finite Element Analysis
+    title: Winding fault diagnosis of power transformer based on finite element analysis
     year: '2018'
   hMhOf1QAAAAJ:Y0pCki6q_DkC:
     citations: 12
@@ -210,7 +210,7 @@ papers:
     title: Application of Jiles-Atherton model in description of temperature characteristics of magnetic core
     year: '2018'
   hMhOf1QAAAAJ:hC7cP41nSMkC:
-    citations: 43
+    citations: 45
     title: Prediction of cerebral aneurysm hemodynamics with porous-medium models of flow-diverting stents via deep learning
     year: '2021'
   hMhOf1QAAAAJ:hFOr9nPyWt4C:
@@ -226,7 +226,7 @@ papers:
     title: Influence of voltage polarity on intensity of shock waves induced by underwater pulse discharges
     year: '2017'
   hMhOf1QAAAAJ:iH-uZ7U-co4C:
-    citations: 4
+    citations: 0
     title: Fault diagnosis method of power transformer winding axial displacement
     year: '2016'
   hMhOf1QAAAAJ:isC4tDSrTZIC:
@@ -274,10 +274,14 @@ papers:
     title: Pulse magnetization characteristics of Fe-based nanocrystalline cores with different remanences
     year: '2016'
   hMhOf1QAAAAJ:roLk4NBRz8UC:
-    citations: 22
+    citations: 24
     title: Effect of electrical breakdown modes on shock wave intensity in water
     year: '2018'
   hMhOf1QAAAAJ:ufrVoPGSRksC:
     citations: 48
     title: Influence of plasma channel impedance model on electrohydraulic shockwave simulation
     year: '2019'
+  hMhOf1QAAAAJ:vV6vV6tmYwMC:
+    citations: 9
+    title: Study on the measurement of pulse magnetization characteristics of toroidal magnetic cores
+    year: '2015'
