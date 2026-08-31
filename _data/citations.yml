@@ -1,8 +1,8 @@
 metadata:
-  last_updated: '2026-08-19'
+  last_updated: '2026-08-31'
 papers:
   hMhOf1QAAAAJ:-f6ydRqryjwC:
-    citations: 53
+    citations: 55
     title: Application of deep learning for predicting the treatment performance of real municipal wastewater based on one-year operation of two anaerobic membrane bioreactors
     year: '2022'
   hMhOf1QAAAAJ:0EnyYjriUFMC:
@@ -54,7 +54,7 @@ papers:
     title: Plasma-based identification of gases in a laser-induced cavitation bubble
     year: '2023'
   hMhOf1QAAAAJ:IWHjjKOFINEC:
-    citations: 18
+    citations: 19
     title: Analysis of cavities characteristics of underwater pulsed current discharge
     year: '2021'
   hMhOf1QAAAAJ:JV2RwH3_ST0C:
@@ -142,7 +142,7 @@ papers:
     title: "\u7535\u529B\u53D8\u538B\u5668\u8F74\u5411\u4F4D\u79FB\u6545\u969C\u8BCA\u65AD\u65B9\u6CD5"
     year: '2016'
   hMhOf1QAAAAJ:UebtZRa9Y70C:
-    citations: 12
+    citations: 13
     title: Pulse magnetic properties measurement and characterization of Fe-based nanocrystalline cores for high-voltage pulse magnetics applications
     year: '2014'
   hMhOf1QAAAAJ:W7OEmFMy1HYC:
@@ -210,7 +210,7 @@ papers:
     title: Application of Jiles-Atherton model in description of temperature characteristics of magnetic core
     year: '2018'
   hMhOf1QAAAAJ:hC7cP41nSMkC:
-    citations: 45
+    citations: 46
     title: Prediction of cerebral aneurysm hemodynamics with porous-medium models of flow-diverting stents via deep learning
     year: '2021'
   hMhOf1QAAAAJ:hFOr9nPyWt4C:
@@ -222,7 +222,7 @@ papers:
     title: Mechanism of charge generation by high-speed water nanodroplets impinging on metal surfaces
     year: '2025'
   hMhOf1QAAAAJ:hqOjcs7Dif8C:
-    citations: 5
+    citations: 6
     title: Influence of voltage polarity on intensity of shock waves induced by underwater pulse discharges
     year: '2017'
   hMhOf1QAAAAJ:iH-uZ7U-co4C:
@@ -274,7 +274,7 @@ papers:
     title: Pulse magnetization characteristics of Fe-based nanocrystalline cores with different remanences
     year: '2016'
   hMhOf1QAAAAJ:roLk4NBRz8UC:
-    citations: 24
+    citations: 25
     title: Effect of electrical breakdown modes on shock wave intensity in water
     year: '2018'
   hMhOf1QAAAAJ:ufrVoPGSRksC:
