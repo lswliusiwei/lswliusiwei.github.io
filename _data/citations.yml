@@ -1,8 +1,8 @@
 metadata:
-  last_updated: '2026-08-31'
+  last_updated: '2026-09-07'
 papers:
   hMhOf1QAAAAJ:-f6ydRqryjwC:
-    citations: 55
+    citations: 56
     title: Application of deep learning for predicting the treatment performance of real municipal wastewater based on one-year operation of two anaerobic membrane bioreactors
     year: '2022'
   hMhOf1QAAAAJ:0EnyYjriUFMC:
@@ -38,7 +38,7 @@ papers:
     title: Intensity improvement of shock waves induced by liquid electrical discharges
     year: '2017'
   hMhOf1QAAAAJ:9ZlFYXVOiuMC:
-    citations: 30
+    citations: 31
     title: Analysis of shock wave induced by underwater pulsed discharge using discharge current interception
     year: '2020'
   hMhOf1QAAAAJ:BqipwSGYUEgC:
@@ -274,7 +274,7 @@ papers:
     title: Pulse magnetization characteristics of Fe-based nanocrystalline cores with different remanences
     year: '2016'
   hMhOf1QAAAAJ:roLk4NBRz8UC:
-    citations: 25
+    citations: 26
     title: Effect of electrical breakdown modes on shock wave intensity in water
     year: '2018'
   hMhOf1QAAAAJ:ufrVoPGSRksC:
