@@ -1,4 +1,4 @@
 User-agent: *
 Disallow:
 
-Sitemap: https://lswliusiwei.github.io/sitemap.xml
+Sitemap: https://liusiwei.cv/sitemap.xml
