@@ -18,7 +18,7 @@ end
 
 sitemap = Nokogiri::XML(destination.join("sitemap.xml").read)
 locations = sitemap.xpath("//*[local-name()='loc']").map(&:text)
-unfinished = %w[/blog/ /books/ /cv/ /_pages/dropdown/ /news/ /plugins/ /people/ /repositories/ /teaching/]
+unfinished = %w[/blog/ /books/ /cv/ /dropdown/ /news/ /plugins/ /people/ /repositories/ /teaching/]
 
 unfinished.each do |route|
   document = read_page.call(route)
