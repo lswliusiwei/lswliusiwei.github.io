@@ -11,6 +11,6 @@ prepare_fixture_site() {
       next if entry.start_with?(".") || excluded.include?(entry)
       FileUtils.cp_r(File.join(root, entry), destination)
     end
-    FileUtils.cp_r(File.join(root, "test/fixtures/content/.") , destination)
+    FileUtils.cp_r(File.join(root, "test/fixtures/content/."), destination)
   ' "${PWD}" "$1"
 }

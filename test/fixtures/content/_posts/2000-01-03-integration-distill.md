@@ -4,7 +4,8 @@ title: Distill integration fixture
 description: Integration of the Distill layout, comments, charts and math plugins.
 permalink: /integration-fixtures/distill/
 giscus_comments: true
-mermaid: true
+mermaid:
+  enabled: true
 tikzjax: true
 sitemap: false
 noindex: true
