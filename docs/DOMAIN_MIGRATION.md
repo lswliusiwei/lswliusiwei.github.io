@@ -9,7 +9,7 @@ GitHub Pages hosts the website, and Cloudflare manages both DNS zones.
 - `https://liusiwei.cv/`, `/publications/`, and `/projects/` serve the website.
 - HTTP and `www` website variants on both domains redirect with status `301`
   to `https://liusiwei.cv`, preserving the path and query string.
-- Canonical links, all 17 sitemap entries, and the robots.txt sitemap URL use
+- Canonical links, the sitemap entries, and the robots.txt sitemap URL use
   the new domain. The deployed `gh-pages` branch contains a single-domain CNAME.
 - The VPN address, MX, SPF, DKIM, Zoho verification, dynamic DNS alias, and
   GitHub verification records match the pre-migration snapshot.
@@ -23,9 +23,8 @@ GitHub Pages hosts the website, and Cloudflare manages both DNS zones.
   website DNS to DNS-only without provisioning the native Pages certificate.
 - [The production build and deployment succeeded](https://github.com/lswliusiwei/lswliusiwei.github.io/actions/runs/49994714475).
   Formatting, upgrade checks, and the published-site broken-link check passed.
-  The existing comments integration test fails because it expects the deleted
-  sample post `/blog/2022/giscus-comments/`; this is independent of the domain
-  migration and was not bypassed.
+  The comments integration test initially depended on a deleted sample post;
+  the follow-up cleanup below replaces that dependency with isolated fixtures.
 
 ## Target configuration
 
@@ -113,21 +112,38 @@ The About / Publications / Projects navigation is a sensible structure for the
 current academic website. The research themes and selected publications make
 the site's purpose clear.
 
-Before expanding the site, consider the following content work separately:
+The follow-up cleanup implements the requested presentation, indexing and test
+changes:
+
+- The homepage portrait has a maximum width of 180 pixels below the 576-pixel
+  breakpoint. Desktop portrait styling is unchanged.
+- Nine unfinished pages remain accessible with `noindex, follow` metadata and
+  `sitemap: false`: CV, bookshelf, people, teaching, repositories, news, blog,
+  dropdown, and the al-folio plugin catalog. The sitemap now contains the eight
+  public research URLs. Existing search results can disappear after crawlers
+  revisit the pages; this is not an immediate search-engine removal request.
+- The in situ probe publication title uses plain BibTeX text rather than the
+  unsupported `\emph` command.
+- Comment and Distill integration builds use disposable source trees with
+  test-only articles. Production builds exclude the entire `test/` directory.
+  The content checks validate the actual generated HTML and sitemap for root
+  and `/al-folio` deployments. See [the test instructions](../test/README.md).
+- `_plugins/personal_site.rb` adds site-specific head metadata and the mobile
+  stylesheet without copying or shadowing gem-owned templates. Candidate
+  branches can be built and reviewed without publishing them.
+
+[All seven integration checks passed](https://github.com/lswliusiwei/lswliusiwei.github.io/actions/runs/50004204077).
+The candidate production build also passed the post-PurgeCSS content checks.
+Browser review confirmed a 180-pixel portrait at 320- and 390-pixel viewports,
+no horizontal overflow, working mobile navigation, and the original 270-pixel
+portrait at a 1280-pixel desktop viewport.
+
+Before expanding the site further, consider this remaining content work:
 
 - Add a verified professional contact address or a dedicated contact section.
 - Complete the CV and provide a current PDF before adding it to navigation.
-- Reduce the portrait size on mobile: at a 390-pixel viewport, it occupies much
-  of the first screen and pushes the research introduction below it. The mobile
-  navigation opens correctly and the page has no horizontal overflow.
 - Add representative results, figures, and linked papers to the project pages
   as those research descriptions develop.
-- Remove unfinished or template pages from the sitemap, or stop publishing
-  them: CV, bookshelf, people, teaching, repositories, news, blog, dropdown,
-  and the al-folio plugin catalog are currently discoverable despite being
-  absent from the main navigation.
-- Fix the visible `\emph` markup in the selected publication about an in situ
-  gas probe; the title currently exposes a LaTeX command in browser text.
 - Consider enabling Open Graph metadata and adding a deliberate preview image
   for links shared through academic and social networks.
 
