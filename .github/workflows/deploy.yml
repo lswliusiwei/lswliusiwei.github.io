@@ -8,6 +8,7 @@ on:
     paths:
       - "CNAME"
       - "assets/**"
+      - "_plugins/**"
       - "**.bib"
       - "**.html"
       - "**.js"
@@ -36,6 +37,7 @@ on:
     paths:
       - "CNAME"
       - "assets/**"
+      - "_plugins/**"
       - "**.bib"
       - "**.html"
       - "**.js"
@@ -103,8 +105,18 @@ jobs:
         run: |
           npm install -g purgecss
           purgecss -c purgecss.config.js
+      - name: Verify published content 🔎
+        run: bundle exec ruby test/verify_site.rb _site
+      - name: Save candidate site for review 📦
+        if: github.ref != 'refs/heads/main' && github.ref != 'refs/heads/master'
+        uses: actions/upload-artifact@v4
+        with:
+          name: site-preview
+          path: _site
+          include-hidden-files: true
+          retention-days: 1
       - name: Deploy 🚀
-        if: github.event_name != 'pull_request'
+        if: github.event_name != 'pull_request' && (github.ref == 'refs/heads/main' || github.ref == 'refs/heads/master')
         uses: JamesIves/github-pages-deploy-action@v4
         with:
           folder: _site

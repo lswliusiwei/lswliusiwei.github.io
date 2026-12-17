@@ -1,6 +1,7 @@
 name: Integration tests
 
 on:
+  workflow_dispatch:
   push:
     branches:
       - master
@@ -10,6 +11,8 @@ on:
       - "Gemfile"
       - "Gemfile.lock"
       - "_config.yml"
+      - "_plugins/**"
+      - "_bibliography/**"
       - "_data/**"
       - "_pages/**"
       - "_posts/**"
@@ -28,6 +31,8 @@ on:
       - "Gemfile"
       - "Gemfile.lock"
       - "_config.yml"
+      - "_plugins/**"
+      - "_bibliography/**"
       - "_data/**"
       - "_pages/**"
       - "_posts/**"
@@ -91,3 +96,6 @@ jobs:
 
       - name: Run CSS minify integration test 🎨
         run: bash test/integration_css_minify.sh
+
+      - name: Run personal site content integration test 🔎
+        run: bash test/integration_site_content.sh

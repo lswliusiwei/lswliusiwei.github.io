@@ -9,4 +9,6 @@ cv_format: rendercv # options: rendercv, jsonresume
 description: Curriculum vitae content will be added later.
 toc:
   sidebar: left
+sitemap: false
+noindex: true
 ---

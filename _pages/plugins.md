@@ -4,6 +4,8 @@ title: plugins
 permalink: /plugins/
 nav: false
 description: featured and bundled plugin ecosystem catalog for al-folio v1.x
+sitemap: false
+noindex: true
 ---
 
 `al-folio` `v1.x` is a starter with plugin-owned runtime features.
