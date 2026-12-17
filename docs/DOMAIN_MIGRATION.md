@@ -53,6 +53,10 @@ The existing service redirect target and status can remain unchanged. Point
 `www.liusiwei.cv` directly to `lswliusiwei.github.io`, rather than to
 `www.868377.xyz`.
 
+The Ruby workflows use the latest patch in the `3.3` series. Pinning an old
+patch release can prevent `ruby/setup-ruby` from running after an
+`ubuntu-latest` image upgrade.
+
 ## Deployment and verification
 
 1. Record the existing DNS records, Pages settings, and redirect rules.
