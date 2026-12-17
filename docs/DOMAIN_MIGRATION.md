@@ -1,7 +1,31 @@
 # Personal website domain migration
 
-The primary academic website is moving from `868377.xyz` to `liusiwei.cv`.
+The primary academic website moved from `868377.xyz` to `liusiwei.cv` on
+17 December 2026 (Japan time).
 GitHub Pages hosts the website, and Cloudflare manages both DNS zones.
+
+## Verified migration result
+
+- `https://liusiwei.cv/`, `/publications/`, and `/projects/` serve the website.
+- HTTP and `www` website variants on both domains redirect with status `301`
+  to `https://liusiwei.cv`, preserving the path and query string.
+- Canonical links, all 17 sitemap entries, and the robots.txt sitemap URL use
+  the new domain. The deployed `gh-pages` branch contains a single-domain CNAME.
+- The VPN address, MX, SPF, DKIM, Zoho verification, dynamic DNS alias, and
+  GitHub verification records match the pre-migration snapshot.
+- `go.868377.xyz` returns `200`; `mail.868377.xyz` retains its `302` redirect
+  to Zoho. Authenticated VPN connections and mailbox delivery were not tested.
+- Website HTTPS and canonical redirects are enforced at Cloudflare. The new
+  domain retains its existing automatic **Full** origin TLS mode. GitHub Pages
+  does not currently expose a native certificate for the new domain, so its
+  separate `https_enforced` setting is false; Cloudflare's HTTPS certificate and
+  website-only redirect provide the public HTTPS endpoint. Do not switch the
+  website DNS to DNS-only without provisioning the native Pages certificate.
+- [The production build and deployment succeeded](https://github.com/lswliusiwei/lswliusiwei.github.io/actions/runs/49994714475).
+  Formatting, upgrade checks, and the published-site broken-link check passed.
+  The existing comments integration test fails because it expects the deleted
+  sample post `/blog/2022/giscus-comments/`; this is independent of the domain
+  migration and was not bypassed.
 
 ## Target configuration
 
@@ -53,6 +77,16 @@ The existing service redirect target and status can remain unchanged. Point
 `www.liusiwei.cv` directly to `lswliusiwei.github.io`, rather than to
 `www.868377.xyz`.
 
+The new domain also has a website-only normalization rule:
+
+```text
+(http.host eq "www.liusiwei.cv") or ((http.host eq "liusiwei.cv") and (not ssl))
+```
+
+It uses the same `concat("https://liusiwei.cv", http.request.uri.path)` target,
+status `301`, and **Preserve query string**. All apex website A records and both
+`www` records are proxied. Other service proxy settings are unchanged.
+
 The Ruby workflows use the latest patch in the `3.3` series. Pinning an old
 patch release can prevent `ruby/setup-ruby` from running after an
 `ubuntu-latest` image upgrade.
@@ -63,7 +97,8 @@ patch release can prevent `ruby/setup-ruby` from running after an
 2. Publish the single-domain `CNAME` and matching Jekyll URL. The deployment
    workflow now watches `CNAME` changes explicitly.
 3. Update the Pages custom domain and new-domain DNS as needed, then confirm
-   HTTPS certificate provisioning. Keep HTTPS enforcement enabled.
+   public HTTPS certificate validity and HTTPS redirection at Cloudflare. Native
+   Pages HTTPS enforcement also requires its own provisioned certificate.
 4. Remove the new domain's reverse website redirect and enable the old domain's
    website-only redirect. Avoid a redirect loop during the switch.
 5. Check the apex and `www` variants over HTTP and HTTPS, deep paths, query
@@ -82,6 +117,11 @@ Before expanding the site, consider the following content work separately:
 
 - Add a verified professional contact address or a dedicated contact section.
 - Complete the CV and provide a current PDF before adding it to navigation.
+- Reduce the portrait size on mobile: at a 390-pixel viewport, it occupies much
+  of the first screen and pushes the research introduction below it. The mobile
+  navigation opens correctly and the page has no horizontal overflow.
+- Add representative results, figures, and linked papers to the project pages
+  as those research descriptions develop.
 - Remove unfinished or template pages from the sitemap, or stop publishing
   them: CV, bookshelf, people, teaching, repositories, news, blog, dropdown,
   and the al-folio plugin catalog are currently discoverable despite being
